@@ -46,9 +46,12 @@ This page provides access to all scripts used in the generation of thematic coll
 
 ## 🧩 MODULES
 
-- Deforestation and Secondary Vegetation _(under construction)_
+### 🌳 Vegetation Loss and Secondary Vegetation
+
+- [Collection 4](https://github.com/mapbiomas-peru/vegetation-loss-secondary-vegetation/tree/main/collection-4)
 
 ---
+
 
 ## 🛠 TOOLKITS
 - [MapBiomas User Toolkit](https://github.com/mapbiomas-brazil/user-toolkit)
