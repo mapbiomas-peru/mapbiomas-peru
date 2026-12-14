@@ -48,7 +48,7 @@ This page provides access to all scripts used in the generation of thematic coll
 
 ### 🌳 Vegetation Loss and Secondary Vegetation
 
-- [Collection 4](https://github.com/mapbiomas-peru/vegetation-loss-secondary-vegetation/tree/main/collection-4)
+- [Collection 4](https://github.com/mapbiomas-peru/vegetation-loss-secondary-vegetation/tree/main)
 
 ---
 
