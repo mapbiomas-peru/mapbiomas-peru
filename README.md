@@ -14,6 +14,7 @@ This page provides access to all scripts used in the generation of thematic coll
 - [Collection 1](https://github.com/mapbiomas-peru/lulc/tree/collection-1)
 - [Collection 2](https://github.com/mapbiomas-peru/lulc/tree/collection-2)
 - [Collection 3](https://github.com/vllactayo/mapbiomas-peru/tree/collection-3)
+- [Collection 4](https://github.com/mapbiomas-peru/lulc/tree/main/collection-4)
 
 ### 🔎 Cross-Cutting Themes
 * [Urban Infrastructure](https://github.com/mapbiomas-peru/urban)
