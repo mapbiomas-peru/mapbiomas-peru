@@ -34,7 +34,7 @@ This page provides access to all scripts used in the generation of thematic coll
 
 ## 🔥 FIRE
 
-- [Collection 2](https://github.com/mapbiomas-peru/fire/tree/main/collection-2)
+- [Collection 2](https://github.com/mapbiomas-peru/fire/tree/main)
 
 ---
 
